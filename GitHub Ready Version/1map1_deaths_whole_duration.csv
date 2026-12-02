@@ -10,5 +10,6 @@ fips,county,state,longitude,latitude,deaths_total,type,count
 42.0,Unknown County,Pennsylvania,-77.827523,40.904604,1,death,1
 48.0,Unknown County,Texas,-99.281824,31.434703,2,death,2
 51.0,Unknown County,Virginia,-78.667056,37.520469,1,death,1
+55043.0,Grant,Wisconsin,-90.7062,42.8675,1,death,1
 55065.0,Lafayette,Wisconsin,-90.1317,42.6605,1,death,1
 55.0,Unknown County,Wisconsin,-89.709392,44.630907,2,death,2

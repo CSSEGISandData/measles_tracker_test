@@ -3,5 +3,6 @@ fips,county,state,longitude,latitude,deaths_total,type,count
 42035.0,Clinton,Pennsylvania,-77.6385,41.234,1,death,1
 42093.0,Montour,Pennsylvania,-76.6586,41.0279,1,death,1
 51.0,Unknown County,Virginia,-78.667056,37.520469,1,death,1
+55043.0,Grant,Wisconsin,-90.7062,42.8675,1,death,1
 55065.0,Lafayette,Wisconsin,-90.1317,42.6605,1,death,1
 55.0,Unknown County,Wisconsin,-89.709392,44.630907,1,death,1
