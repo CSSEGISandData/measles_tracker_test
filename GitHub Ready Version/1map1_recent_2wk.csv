@@ -1,120 +1,132 @@
 fips,county,state,longitude,latitude,cases_total,type,count
-18001.0,Adams,Indiana,-84.9367,40.7457,11,imported,0
-18001.0,Adams,Indiana,-84.9367,40.7457,11,local,11
+18001.0,Adams,Indiana,-84.9367,40.7457,38,imported,0
+18001.0,Adams,Indiana,-84.9367,40.7457,38,local,38
+18003.0,Allen,Indiana,-85.0665,41.0909,31,imported,0
+18003.0,Allen,Indiana,-85.0665,41.0909,31,local,31
 39005.0,Ashland,Ohio,-82.2707,40.846,5,imported,0
 39005.0,Ashland,Ohio,-82.2707,40.846,5,local,5
-21011.0,Bath,Kentucky,-83.7427,38.145,3,imported,0
-21011.0,Bath,Kentucky,-83.7427,38.145,3,local,3
+21011.0,Bath,Kentucky,-83.7427,38.145,8,imported,0
+21011.0,Bath,Kentucky,-83.7427,38.145,8,local,8
 42011.0,Berks,Pennsylvania,-75.926,40.4163,2,imported,0
 42011.0,Berks,Pennsylvania,-75.926,40.4163,2,local,2
-42013.0,Blair,Pennsylvania,-78.3483,40.4811,3,imported,0
-42013.0,Blair,Pennsylvania,-78.3483,40.4811,3,local,3
+42013.0,Blair,Pennsylvania,-78.3483,40.4811,6,imported,0
+42013.0,Blair,Pennsylvania,-78.3483,40.4811,6,local,6
 42017.0,Bucks,Pennsylvania,-75.1069,40.337,1,imported,0
 42017.0,Bucks,Pennsylvania,-75.1069,40.337,1,local,1
 26025.0,Calhoun,Michigan,-85.0056,42.2465,2,imported,0
 26025.0,Calhoun,Michigan,-85.0056,42.2465,2,local,2
 36011.0,Cayuga,New York,-76.5545,42.9175,1,imported,0
 36011.0,Cayuga,New York,-76.5545,42.9175,1,local,1
-0.0,Central Region,Virginia,-78.21679447,37.4025616,8,imported,0
-0.0,Central Region,Virginia,-78.21679447,37.4025616,8,local,8
-42027.0,Centre,Pennsylvania,-77.8199,40.9189,7,imported,0
-42027.0,Centre,Pennsylvania,-77.8199,40.9189,7,local,7
+0.0,Central Region,Virginia,-78.21679447,37.4025616,10,imported,0
+0.0,Central Region,Virginia,-78.21679447,37.4025616,10,local,10
+42027.0,Centre,Pennsylvania,-77.8199,40.9189,15,imported,0
+42027.0,Centre,Pennsylvania,-77.8199,40.9189,15,local,15
 36013.0,Chautauqua,New York,-79.3663,42.2281,2,imported,0
 36013.0,Chautauqua,New York,-79.3663,42.2281,2,local,2
-42029.0,Chester,Pennsylvania,-75.7484,39.9731,6,imported,0
-42029.0,Chester,Pennsylvania,-75.7484,39.9731,6,local,6
-55017.0,Chippewa,Wisconsin,-91.2799,45.0694,2,imported,0
-55017.0,Chippewa,Wisconsin,-91.2799,45.0694,2,local,2
-21047.0,Christian,Kentucky,-87.4904,36.8941,3,imported,0
-21047.0,Christian,Kentucky,-87.4904,36.8941,3,local,3
+42029.0,Chester,Pennsylvania,-75.7484,39.9731,18,imported,0
+42029.0,Chester,Pennsylvania,-75.7484,39.9731,18,local,18
+55017.0,Chippewa,Wisconsin,-91.2799,45.0694,3,imported,0
+55017.0,Chippewa,Wisconsin,-91.2799,45.0694,3,local,3
+21047.0,Christian,Kentucky,-87.4904,36.8941,9,imported,0
+21047.0,Christian,Kentucky,-87.4904,36.8941,9,local,9
 42031.0,Clarion,Pennsylvania,-79.421,41.1924,1,imported,0
 42031.0,Clarion,Pennsylvania,-79.421,41.1924,1,local,1
-55019.0,Clark,Wisconsin,-90.6121,44.7347,6,imported,0
-55019.0,Clark,Wisconsin,-90.6121,44.7347,6,local,6
-42035.0,Clinton,Pennsylvania,-77.6385,41.234,5,imported,0
-42035.0,Clinton,Pennsylvania,-77.6385,41.234,5,local,5
-55021.0,Columbia,Wisconsin,-89.3337,43.4666,54,imported,0
-55021.0,Columbia,Wisconsin,-89.3337,43.4666,54,local,54
+55019.0,Clark,Wisconsin,-90.6121,44.7347,14,imported,0
+55019.0,Clark,Wisconsin,-90.6121,44.7347,14,local,14
+42035.0,Clinton,Pennsylvania,-77.6385,41.234,13,imported,0
+42035.0,Clinton,Pennsylvania,-77.6385,41.234,13,local,13
+55021.0,Columbia,Wisconsin,-89.3337,43.4666,56,imported,0
+55021.0,Columbia,Wisconsin,-89.3337,43.4666,56,local,56
 36023.0,Cortland,New York,-76.0703,42.595,1,imported,0
 36023.0,Cortland,New York,-76.0703,42.595,1,local,1
 39031.0,Coshocton,Ohio,-81.9201,40.3017,3,imported,0
 39031.0,Coshocton,Ohio,-81.9201,40.3017,3,local,3
-42039.0,Crawford,Pennsylvania,-80.1062,41.6847,14,imported,0
-42039.0,Crawford,Pennsylvania,-80.1062,41.6847,14,local,14
-55023.0,Crawford,Wisconsin,-90.931,43.2395,12,imported,0
-55023.0,Crawford,Wisconsin,-90.931,43.2395,12,local,12
+42039.0,Crawford,Pennsylvania,-80.1062,41.6847,16,imported,0
+42039.0,Crawford,Pennsylvania,-80.1062,41.6847,16,local,16
+55023.0,Crawford,Wisconsin,-90.931,43.2395,13,imported,0
+55023.0,Crawford,Wisconsin,-90.931,43.2395,13,local,13
 27035.0,Crow Wing,Minnesota,-94.0709,46.4824,1,imported,0
 27035.0,Crow Wing,Minnesota,-94.0709,46.4824,1,local,1
-42043.0,Dauphin,Pennsylvania,-76.7794,40.4155,12,imported,0
-42043.0,Dauphin,Pennsylvania,-76.7794,40.4155,12,local,12
+42043.0,Dauphin,Pennsylvania,-76.7794,40.4155,15,imported,0
+42043.0,Dauphin,Pennsylvania,-76.7794,40.4155,15,local,15
 18033.0,DeKalb,Indiana,-84.9991,41.3976,1,imported,0
 18033.0,DeKalb,Indiana,-84.9991,41.3976,1,local,1
 20041.0,Dickinson,Kansas,-97.1527,38.8665,1,imported,0
 20041.0,Dickinson,Kansas,-97.1527,38.8665,1,local,1
 17041.0,Douglas,Illinois,-88.2173,39.7694,1,imported,0
 17041.0,Douglas,Illinois,-88.2173,39.7694,1,local,1
-55035.0,Eau Claire,Wisconsin,-91.286,44.7268,2,imported,0
-55035.0,Eau Claire,Wisconsin,-91.286,44.7268,2,local,2
+55033.0,Dunn,Wisconsin,-91.8964,44.9466,7,imported,0
+55033.0,Dunn,Wisconsin,-91.8964,44.9466,7,local,7
+55035.0,Eau Claire,Wisconsin,-91.286,44.7268,6,imported,0
+55035.0,Eau Claire,Wisconsin,-91.286,44.7268,6,local,6
 18039.0,Elkhart,Indiana,-85.8587,41.5974,3,imported,0
 18039.0,Elkhart,Indiana,-85.8587,41.5974,3,local,3
-18041.0,Fayette,Indiana,-85.1788,39.64,2,imported,0
-18041.0,Fayette,Indiana,-85.1788,39.64,2,local,2
-42055.0,Franklin,Pennsylvania,-77.7213,39.9274,2,imported,0
-42055.0,Franklin,Pennsylvania,-77.7213,39.9274,2,local,2
+18041.0,Fayette,Indiana,-85.1788,39.64,3,imported,0
+18041.0,Fayette,Indiana,-85.1788,39.64,3,local,3
+18047.0,Franklin,Indiana,-85.0602,39.4149,1,imported,0
+18047.0,Franklin,Indiana,-85.0602,39.4149,1,local,1
+42055.0,Franklin,Pennsylvania,-77.7213,39.9274,5,imported,0
+42055.0,Franklin,Pennsylvania,-77.7213,39.9274,5,local,5
 39053.0,Gallia,Ohio,-82.3169,38.8247,4,imported,0
 39053.0,Gallia,Ohio,-82.3169,38.8247,4,local,4
 39055.0,Geauga,Ohio,-81.1786,41.4996,4,imported,0
 39055.0,Geauga,Ohio,-81.1786,41.4996,4,local,4
-55043.0,Grant,Wisconsin,-90.7062,42.8675,1,imported,0
-55043.0,Grant,Wisconsin,-90.7062,42.8675,1,local,1
-55047.0,Green Lake,Wisconsin,-89.0449,43.8004,21,imported,0
-55047.0,Green Lake,Wisconsin,-89.0449,43.8004,21,local,21
+55043.0,Grant,Wisconsin,-90.7062,42.8675,3,imported,0
+55043.0,Grant,Wisconsin,-90.7062,42.8675,3,local,3
+55047.0,Green Lake,Wisconsin,-89.0449,43.8004,22,imported,0
+55047.0,Green Lake,Wisconsin,-89.0449,43.8004,22,local,22
 19.0,HHS District 5,Iowa,-93.6479,41.6804,2,imported,0
 19.0,HHS District 5,Iowa,-93.6479,41.6804,2,local,2
 19.0,HHS District 7,Iowa,-91.3281,41.9558,1,imported,0
 19.0,HHS District 7,Iowa,-91.3281,41.9558,1,local,1
 39075.0,Holmes,Ohio,-81.9293,40.5612,1,imported,0
 39075.0,Holmes,Ohio,-81.9293,40.5612,1,local,1
-42063.0,Indiana,Pennsylvania,-79.0876,40.652,4,imported,0
-42063.0,Indiana,Pennsylvania,-79.0876,40.652,4,local,4
-55053.0,Jackson,Wisconsin,-90.8052,44.3192,34,imported,0
-55053.0,Jackson,Wisconsin,-90.8052,44.3192,34,local,34
+42063.0,Indiana,Pennsylvania,-79.0876,40.652,7,imported,0
+42063.0,Indiana,Pennsylvania,-79.0876,40.652,7,local,7
+55053.0,Jackson,Wisconsin,-90.8052,44.3192,79,imported,0
+55053.0,Jackson,Wisconsin,-90.8052,44.3192,79,local,79
 18075.0,Jay,Indiana,-85.0056,40.4379,1,imported,0
 18075.0,Jay,Indiana,-85.0056,40.4379,1,local,1
-42065.0,Jefferson,Pennsylvania,-78.9994,41.1282,13,imported,0
-42065.0,Jefferson,Pennsylvania,-78.9994,41.1282,13,local,13
+18077.0,Jefferson,Indiana,-85.4386,38.7858,3,imported,0
+18077.0,Jefferson,Indiana,-85.4386,38.7858,3,local,3
+42065.0,Jefferson,Pennsylvania,-78.9994,41.1282,14,imported,0
+42065.0,Jefferson,Pennsylvania,-78.9994,41.1282,14,local,14
+55055.0,Jefferson,Wisconsin,-88.7759,43.0208,1,imported,0
+55055.0,Jefferson,Wisconsin,-88.7759,43.0208,1,local,1
 18079.0,Jennings,Indiana,-85.6281,38.9969,2,imported,0
 18079.0,Jennings,Indiana,-85.6281,38.9969,2,local,2
+42067.0,Juniata,Pennsylvania,-77.4022,40.5311,6,imported,0
+42067.0,Juniata,Pennsylvania,-77.4022,40.5311,6,local,6
 10001.0,Kent,Delaware,-75.5686,39.086,1,imported,0
 10001.0,Kent,Delaware,-75.5686,39.086,1,local,1
-18087.0,LaGrange,Indiana,-85.4265,41.6426,6,imported,0
-18087.0,LaGrange,Indiana,-85.4265,41.6426,6,local,6
-55065.0,Lafayette,Wisconsin,-90.1317,42.6605,12,imported,0
-55065.0,Lafayette,Wisconsin,-90.1317,42.6605,12,local,12
-42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,43,imported,0
-42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,43,local,43
+18087.0,LaGrange,Indiana,-85.4265,41.6426,28,imported,0
+18087.0,LaGrange,Indiana,-85.4265,41.6426,28,local,28
+55065.0,Lafayette,Wisconsin,-90.1317,42.6605,13,imported,0
+55065.0,Lafayette,Wisconsin,-90.1317,42.6605,13,local,13
+42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,79,imported,0
+42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,79,local,79
 42075.0,Lebanon,Pennsylvania,-76.4577,40.3672,1,imported,0
 42075.0,Lebanon,Pennsylvania,-76.4577,40.3672,1,local,1
 42081.0,Lycoming,Pennsylvania,-77.0645,41.3434,8,imported,0
 42081.0,Lycoming,Pennsylvania,-77.0645,41.3434,8,local,8
-55073.0,Marathon,Wisconsin,-89.7591,44.8983,2,imported,0
-55073.0,Marathon,Wisconsin,-89.7591,44.8983,2,local,2
-55077.0,Marquette,Wisconsin,-89.3987,43.8196,40,imported,0
-55077.0,Marquette,Wisconsin,-89.3987,43.8196,40,local,40
+55073.0,Marathon,Wisconsin,-89.7591,44.8983,3,imported,0
+55073.0,Marathon,Wisconsin,-89.7591,44.8983,3,local,3
+55077.0,Marquette,Wisconsin,-89.3987,43.8196,59,imported,0
+55077.0,Marquette,Wisconsin,-89.3987,43.8196,59,local,59
 39103.0,Medina,Ohio,-81.8997,41.1176,12,imported,0
 39103.0,Medina,Ohio,-81.8997,41.1176,12,local,12
 39107.0,Mercer,Ohio,-84.6294,40.54,4,imported,0
 39107.0,Mercer,Ohio,-84.6294,40.54,4,local,4
 42085.0,Mercer,Pennsylvania,-80.2577,41.3022,2,imported,0
 42085.0,Mercer,Pennsylvania,-80.2577,41.3022,2,local,2
-42087.0,Mifflin,Pennsylvania,-77.617,40.6104,4,imported,0
-42087.0,Mifflin,Pennsylvania,-77.617,40.6104,4,local,4
+42087.0,Mifflin,Pennsylvania,-77.617,40.6104,7,imported,0
+42087.0,Mifflin,Pennsylvania,-77.617,40.6104,7,local,7
 39111.0,Monroe,Ohio,-81.0829,39.7274,1,imported,0
 39111.0,Monroe,Ohio,-81.0829,39.7274,1,local,1
-55081.0,Monroe,Wisconsin,-90.6178,43.9457,5,imported,0
-55081.0,Monroe,Wisconsin,-90.6178,43.9457,5,local,5
-21181.0,Nicholas,Kentucky,-84.0153,38.3356,4,imported,0
-21181.0,Nicholas,Kentucky,-84.0153,38.3356,4,local,4
+55081.0,Monroe,Wisconsin,-90.6178,43.9457,35,imported,0
+55081.0,Monroe,Wisconsin,-90.6178,43.9457,35,local,35
+21181.0,Nicholas,Kentucky,-84.0153,38.3356,5,imported,0
+21181.0,Nicholas,Kentucky,-84.0153,38.3356,5,local,5
 18113.0,Noble,Indiana,-85.4175,41.3986,1,imported,0
 18113.0,Noble,Indiana,-85.4175,41.3986,1,local,1
 42097.0,Northumberland,Pennsylvania,-76.7095,40.852,1,imported,0
@@ -125,45 +137,63 @@ fips,county,state,longitude,latitude,cases_total,type,count
 50019.0,Orleans,Vermont,-72.2436,44.829,13,local,13
 20139.0,Osage,Kansas,-95.7269,38.6523,4,imported,0
 20139.0,Osage,Kansas,-95.7269,38.6523,4,local,4
-18121.0,Parke,Indiana,-87.2064,39.7736,1,imported,0
-18121.0,Parke,Indiana,-87.2064,39.7736,1,local,1
-55091.0,Pepin,Wisconsin,-92.0016,44.5829,2,imported,0
-55091.0,Pepin,Wisconsin,-92.0016,44.5829,2,local,2
+18121.0,Parke,Indiana,-87.2064,39.7736,13,imported,0
+18121.0,Parke,Indiana,-87.2064,39.7736,13,local,13
+55091.0,Pepin,Wisconsin,-92.0016,44.5829,6,imported,0
+55091.0,Pepin,Wisconsin,-92.0016,44.5829,6,local,6
+42099.0,Perry,Pennsylvania,-77.2623,40.3984,1,imported,0
+42099.0,Perry,Pennsylvania,-77.2623,40.3984,1,local,1
 39131.0,Pike,Ohio,-83.0668,39.0773,1,imported,0
 39131.0,Pike,Ohio,-83.0668,39.0773,1,local,1
-55099.0,Price,Wisconsin,-90.3614,45.6804,21,imported,0
-55099.0,Price,Wisconsin,-90.3614,45.6804,21,local,21
+55097.0,Portage,Wisconsin,-89.5014,44.476,2,imported,0
+55097.0,Portage,Wisconsin,-89.5014,44.476,2,local,2
+55099.0,Price,Wisconsin,-90.3614,45.6804,27,imported,0
+55099.0,Price,Wisconsin,-90.3614,45.6804,27,local,27
 55111.0,Sauk,Wisconsin,-89.9482,43.4267,1,imported,0
 55111.0,Sauk,Wisconsin,-89.9482,43.4267,1,local,1
 42107.0,Schuylkill,Pennsylvania,-76.216,40.7058,1,imported,0
 42107.0,Schuylkill,Pennsylvania,-76.216,40.7058,1,local,1
-36099.0,Seneca,New York,-76.8238,42.7811,32,imported,0
-36099.0,Seneca,New York,-76.8238,42.7811,32,local,32
-55115.0,Shawano,Wisconsin,-88.7654,44.7892,5,imported,0
-55115.0,Shawano,Wisconsin,-88.7654,44.7892,5,local,5
+36099.0,Seneca,New York,-76.8238,42.7811,64,imported,0
+36099.0,Seneca,New York,-76.8238,42.7811,64,local,64
+55115.0,Shawano,Wisconsin,-88.7654,44.7892,16,imported,0
+55115.0,Shawano,Wisconsin,-88.7654,44.7892,16,local,16
 42109.0,Snyder,Pennsylvania,-77.0702,40.7698,1,imported,0
 42109.0,Snyder,Pennsylvania,-77.0702,40.7698,1,local,1
 ,Southwest Region,Virginia,-81.21939124,37.03794692,2,imported,0
 ,Southwest Region,Virginia,-81.21939124,37.03794692,2,local,2
 26149.0,St. Joseph,Michigan,-85.5278,41.9144,1,imported,0
 26149.0,St. Joseph,Michigan,-85.5278,41.9144,1,local,1
-36101.0,Steuben,New York,-77.3838,42.2678,1,imported,0
-36101.0,Steuben,New York,-77.3838,42.2678,1,local,1
-21219.0,Todd,Kentucky,-87.1792,36.8357,1,imported,0
-21219.0,Todd,Kentucky,-87.1792,36.8357,1,local,1
+18149.0,Starke,Indiana,-86.6476,41.2809,1,imported,0
+18149.0,Starke,Indiana,-86.6476,41.2809,1,local,1
+36101.0,Steuben,New York,-77.3838,42.2678,2,imported,0
+36101.0,Steuben,New York,-77.3838,42.2678,2,local,2
+18155.0,Switzerland,Indiana,-85.037,38.8262,1,imported,0
+18155.0,Switzerland,Indiana,-85.037,38.8262,1,local,1
+55119.0,Taylor,Wisconsin,-90.5012,45.2116,6,imported,0
+55119.0,Taylor,Wisconsin,-90.5012,45.2116,6,local,6
+21219.0,Todd,Kentucky,-87.1792,36.8357,3,imported,0
+21219.0,Todd,Kentucky,-87.1792,36.8357,3,local,3
 27153.0,Todd,Minnesota,-94.8976,46.0706,24,imported,0
 27153.0,Todd,Minnesota,-94.8976,46.0706,24,local,24
-21221.0,Trigg,Kentucky,-87.8733,36.8064,7,imported,0
-21221.0,Trigg,Kentucky,-87.8733,36.8064,7,local,7
+21221.0,Trigg,Kentucky,-87.8733,36.8064,8,imported,0
+21221.0,Trigg,Kentucky,-87.8733,36.8064,8,local,8
 39155.0,Trumbull,Ohio,-80.7613,41.317,3,imported,0
 39155.0,Trumbull,Ohio,-80.7613,41.317,3,local,3
-42123.0,Warren,Pennsylvania,-79.2741,41.8145,1,imported,0
-42123.0,Warren,Pennsylvania,-79.2741,41.8145,1,local,1
-55135.0,Waupaca,Wisconsin,-88.9648,44.4705,5,imported,0
-55135.0,Waupaca,Wisconsin,-88.9648,44.4705,5,local,5
-18177.0,Wayne,Indiana,-85.0099,39.8644,1,imported,0
-18177.0,Wayne,Indiana,-85.0099,39.8644,1,local,1
+42119.0,Union,Pennsylvania,-77.0622,40.963,1,imported,0
+42119.0,Union,Pennsylvania,-77.0622,40.963,1,local,1
+55123.0,Vernon,Wisconsin,-90.8344,43.5939,14,imported,0
+55123.0,Vernon,Wisconsin,-90.8344,43.5939,14,local,14
+42123.0,Warren,Pennsylvania,-79.2741,41.8145,2,imported,0
+42123.0,Warren,Pennsylvania,-79.2741,41.8145,2,local,2
+18175.0,Washington,Indiana,-86.1053,38.6,1,imported,0
+18175.0,Washington,Indiana,-86.1053,38.6,1,local,1
+55135.0,Waupaca,Wisconsin,-88.9648,44.4705,28,imported,0
+55135.0,Waupaca,Wisconsin,-88.9648,44.4705,28,local,28
+18177.0,Wayne,Indiana,-85.0099,39.8644,5,imported,0
+18177.0,Wayne,Indiana,-85.0099,39.8644,5,local,5
 39169.0,Wayne,Ohio,-81.888,40.8289,5,imported,0
 39169.0,Wayne,Ohio,-81.888,40.8289,5,local,5
+55141.0,Wood,Wisconsin,-90.0416,44.4553,1,imported,0
+55141.0,Wood,Wisconsin,-90.0416,44.4553,1,local,1
 42133.0,York,Pennsylvania,-76.7265,39.92,6,imported,0
 42133.0,York,Pennsylvania,-76.7265,39.92,6,local,6
