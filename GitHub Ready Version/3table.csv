@@ -1,5 +1,5 @@
 County,Imported,Local,Total,Recent 2 Weeks,2025,2026
-U.S.,254,8564,8818,632,2286,6532
+U.S.,261,8566,8827,552,2285,6542
 "Spartanburg, South Carolina",5,935,940,0,330,610
 "Lancaster, Pennsylvania",0,572,572,43,1,571
 "Gaines, Texas",0,414,414,0,414,0
@@ -7,8 +7,8 @@ U.S.,254,8564,8818,632,2286,6532
 "Southwest Health District, Utah",0,267,267,0,155,112
 "Grant, Wisconsin",0,234,234,1,0,234
 "Mifflin, Pennsylvania",0,209,209,4,0,209
-"Central Region, Virginia",0,204,204,43,1,203
-"Todd, Minnesota",0,201,201,65,0,201
+"Central Region, Virginia",0,204,204,8,1,203
+"Todd, Minnesota",0,201,201,24,0,201
 "Hudspeth, Texas",0,136,136,0,0,136
 "Lafayette, Wisconsin",0,136,136,12,0,136
 "Central, Utah",0,121,121,0,3,118
@@ -72,7 +72,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Pembina, North Dakota",0,23,23,0,0,23
 "Warren, Pennsylvania",0,22,22,1,0,22
 "Clark, Washington",1,20,21,0,0,21
-"HHS District 3, Iowa",0,21,21,1,0,21
+"HHS District 3, Iowa",0,21,21,0,0,21
 "Price, Wisconsin",0,21,21,21,0,21
 "Steuben, New York",0,21,21,1,0,21
 "Union, Pennsylvania",0,20,20,0,0,20
@@ -107,8 +107,9 @@ U.S.,254,8564,8818,632,2286,6532
 "Ashland, Ohio",0,13,13,5,0,13
 "Crawford, Wisconsin",0,13,13,12,0,13
 "Morrow, Ohio",0,13,13,0,0,13
+"Orleans, Vermont",0,13,13,13,0,13
 "Sacramento, California",2,11,13,0,1,12
-"St. Mary's, Maryland",0,13,13,0,0,13
+"St. Mary's, Maryland",2,11,13,0,0,13
 "Chautauqua, New York",0,12,12,2,0,12
 "Douglas, Illinois",0,12,12,1,0,12
 "Ector, Texas",0,12,12,0,12,0
@@ -142,12 +143,12 @@ U.S.,254,8564,8818,632,2286,6532
 "Northern Region, Virginia",0,9,9,0,0,9
 "Placer, California",1,8,9,0,1,8
 "Broward, Florida",5,3,8,0,2,6
-"Carroll, Maryland",0,8,8,0,0,8
+"Carroll, Maryland",5,3,8,0,0,8
 "Cass, North Dakota",2,6,8,0,7,1
 "Duval, Florida",0,8,8,0,1,7
 "Erie, Pennsylvania",2,6,8,0,8,0
 "Greenville, South Carolina",0,8,8,0,0,8
-"HHS District 6, Iowa",0,8,8,3,0,8
+"HHS District 6, Iowa",0,8,8,0,0,8
 "Lincoln, South Dakota",7,1,8,0,8,0
 "Marathon, Wisconsin",0,8,8,2,0,8
 "Mercer, Ohio",0,8,8,4,0,8
@@ -158,7 +159,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Rockwall, Texas",0,8,8,0,2,6
 "Schuylkill, Pennsylvania",0,8,8,1,0,8
 "Williamson, Texas",0,8,8,0,8,0
-"Wright, Missouri",0,8,8,3,0,8
+"Wright, Missouri",0,8,8,0,0,8
 "Benton, Missouri",0,7,7,0,0,7
 "Buncombe, North Carolina",3,4,7,0,0,7
 "Caldwell, Kentucky",0,7,7,0,0,7
@@ -173,7 +174,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Macon, Georgia",0,7,7,0,0,7
 "Midland, Texas",0,7,7,0,7,0
 "Pawnee, Kansas",0,7,7,0,7,0
-"St. Joseph, Michigan",0,7,7,3,0,7
+"St. Joseph, Michigan",0,7,7,1,0,7
 "Unknown County, South Carolina",0,7,7,0,0,7
 "Walla Walla, Washington",0,7,7,0,0,7
 "Washtenaw, Michigan",1,6,7,0,0,7
@@ -184,7 +185,6 @@ U.S.,254,8564,8818,632,2286,6532
 "Blair, Pennsylvania",0,6,6,3,0,6
 "Boundary, Idaho",0,6,6,0,6,0
 "Cambria, Pennsylvania",0,6,6,0,0,6
-"Canyon, Idaho",0,6,6,0,0,6
 "DeKalb, Indiana",0,6,6,1,0,6
 "Eastern, Iowa",1,5,6,0,6,0
 "Faulkner, Arkansas",1,5,6,0,6,0
@@ -193,7 +193,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Fremont, Wyoming",0,6,6,0,5,1
 "Grant, South Dakota",5,1,6,0,0,6
 "Hennepin, Minnesota",2,4,6,0,2,4
-"Hillsdale, Michigan",0,6,6,2,0,6
+"Hillsdale, Michigan",0,6,6,0,0,6
 "Kiowa, Kansas",0,6,6,0,6,0
 "Lake, Colorado",0,6,6,0,0,6
 "Monroe, Wisconsin",0,6,6,5,0,6
@@ -250,6 +250,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Fannin, Texas",0,4,4,0,4,0
 "Fayette, Indiana",0,4,4,2,0,4
 "Grand Traverse, Michigan",0,4,4,0,4,0
+"Hampshire, West Virginia",0,4,4,0,0,4
 "Hill, Montana",0,4,4,0,4,0
 "Jessamine, Kentucky",0,4,4,0,0,4
 "Kent, Michigan",2,2,4,0,4,0
@@ -282,13 +283,13 @@ U.S.,254,8564,8818,632,2286,6532
 "Clark, Indiana",0,3,3,0,0,3
 "Coshocton, Ohio",0,3,3,3,0,3
 "Greene, Missouri",0,3,3,0,0,3
-"HHS District 7, Iowa",0,3,3,2,0,3
+"HHS District 7, Iowa",0,3,3,1,0,3
 "Hartford, Connecticut",2,1,3,0,0,3
 "Hillsborough, Florida",0,3,3,0,0,3
 "Honolulu, Hawaii",3,0,3,0,2,1
 "Hudson, New Jersey",1,2,3,0,2,1
 "Lee, Florida",0,3,3,0,0,3
-"Madison, Idaho",0,3,3,0,0,3
+"Madison, Idaho",0,3,3,0,1,2
 "Madison, Illinois",0,3,3,0,0,3
 "Manatee, Florida",1,2,3,0,0,3
 "Martin, Texas",0,3,3,0,3,0
@@ -306,7 +307,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Region 1, Louisiana",2,1,3,0,2,1
 "San Juan, Utah",0,3,3,0,0,3
 "San Mateo, California",3,0,3,0,1,2
-"Sanilac, Michigan",0,3,3,2,0,3
+"Sanilac, Michigan",0,3,3,0,0,3
 "Santa Clara, California",2,1,3,0,1,2
 "St. Johns, Florida",0,3,3,0,0,3
 "Steuben, Indiana",0,3,3,0,0,3
@@ -379,13 +380,12 @@ U.S.,254,8564,8818,632,2286,6532
 "Tulare, California",0,2,2,0,2,0
 "Tuolumne, California",2,0,2,0,2,0
 "Union, North Carolina",0,2,2,0,0,2
-"Unknown County, Idaho",0,2,2,0,2,0
 "Unknown County, Illinois",0,2,2,0,2,0
 "Washington, District of Columbia",1,1,2,0,1,1
 "Weber-Morgan, Utah",0,2,2,0,0,2
 "Westmoreland, Pennsylvania",0,2,2,0,0,2
 "Whatcom, Washington",2,0,2,0,2,0
-"Adair, Missouri",0,1,1,1,0,1
+"Adair, Missouri",0,1,1,0,0,1
 "Adams, Pennsylvania",0,1,1,0,0,1
 "Allegan, Michigan",0,1,1,0,1,0
 "Allen, Ohio",1,0,1,0,1,0
@@ -452,7 +452,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Jefferson, Colorado",0,1,1,0,0,1
 "Jefferson, New York",0,1,1,0,0,1
 "Johnston, North Carolina",0,1,1,0,0,1
-"Kanabec, Minnesota",0,1,1,1,0,1
+"Kanabec, Minnesota",0,1,1,0,0,1
 "Kansas City, Missouri",0,1,1,0,0,1
 "Kenai Peninsula, Alaska",1,0,1,0,1,0
 "Kendall, Texas",0,1,1,0,0,1
@@ -487,7 +487,7 @@ U.S.,254,8564,8818,632,2286,6532
 "Putnam, Indiana",0,1,1,0,1,0
 "Putnam, New York",0,1,1,0,1,0
 "Rains, Texas",1,0,1,0,1,0
-"Ramsey, Minnesota",0,1,1,1,0,1
+"Ramsey, Minnesota",0,1,1,0,0,1
 "Region 9, Louisiana",1,0,1,0,1,0
 "Richland, Wisconsin",0,1,1,0,0,1
 "Ripley, Indiana",0,1,1,0,0,1

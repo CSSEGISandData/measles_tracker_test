@@ -89,14 +89,12 @@ fips,county,state,longitude,latitude,cases_total,type,count
 26025.0,Calhoun,Michigan,-85.0056,42.2465,2,local,2
 42021.0,Cambria,Pennsylvania,-78.7134,40.4951,6,imported,0
 42021.0,Cambria,Pennsylvania,-78.7134,40.4951,6,local,6
-16027.0,Canyon,Idaho,-116.7093,43.6251,6,imported,0
-16027.0,Canyon,Idaho,-116.7093,43.6251,6,local,6
 30009.0,Carbon,Montana,-109.0281,45.2274,2,imported,0
 30009.0,Carbon,Montana,-109.0281,45.2274,2,local,2
 21041.0,Carroll,Kentucky,-85.1236,38.6678,5,imported,0
 21041.0,Carroll,Kentucky,-85.1236,38.6678,5,local,5
-24013.0,Carroll,Maryland,-77.0225,39.5629,8,imported,0
-24013.0,Carroll,Maryland,-77.0225,39.5629,8,local,8
+24013.0,Carroll,Maryland,-77.0225,39.5629,8,imported,5
+24013.0,Carroll,Maryland,-77.0225,39.5629,8,local,3
 38017.0,Cass,North Dakota,-97.248,46.933,8,imported,2
 38017.0,Cass,North Dakota,-97.248,46.933,8,local,6
 36009.0,Cattaraugus,New York,-78.6788,42.2486,5,imported,0
@@ -281,6 +279,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 19.0,HHS District 6,Iowa,-92.1169,41.2057,8,local,8
 19.0,HHS District 7,Iowa,-91.3281,41.9558,3,imported,0
 19.0,HHS District 7,Iowa,-91.3281,41.9558,3,local,3
+54027.0,Hampshire,West Virginia,-78.6141,39.3171,4,imported,0
+54027.0,Hampshire,West Virginia,-78.6141,39.3171,4,local,4
 45049.0,Hampton,South Carolina,-81.1407,32.7763,1,imported,1
 45049.0,Hampton,South Carolina,-81.1407,32.7763,1,local,0
 39063.0,Hancock,Ohio,-83.6665,41.0019,1,imported,0
@@ -507,6 +507,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 6059.0,Orange,California,-117.7609,33.7031,8,local,2
 12095.0,Orange,Florida,-81.3235,28.5144,3,imported,0
 12095.0,Orange,Florida,-81.3235,28.5144,3,local,3
+50019.0,Orleans,Vermont,-72.2436,44.829,13,imported,0
+50019.0,Orleans,Vermont,-72.2436,44.829,13,local,13
 20139.0,Osage,Kansas,-95.7269,38.6523,24,imported,0
 20139.0,Osage,Kansas,-95.7269,38.6523,24,local,24
 12097.0,Osceola,Florida,-81.1495,28.0626,1,imported,1
@@ -661,8 +663,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 36089.0,St. Lawrence,New York,-75.0691,44.4964,6,local,6
 29189.0,St. Louis,Missouri,-90.4434,38.6407,1,imported,0
 29189.0,St. Louis,Missouri,-90.4434,38.6407,1,local,1
-24037.0,St. Mary's,Maryland,-76.6058,38.3024,13,imported,0
-24037.0,St. Mary's,Maryland,-76.6058,38.3024,13,local,13
+24037.0,St. Mary's,Maryland,-76.6058,38.3024,13,imported,2
+24037.0,St. Mary's,Maryland,-76.6058,38.3024,13,local,11
 39151.0,Stark,Ohio,-81.3656,40.8139,1,imported,0
 39151.0,Stark,Ohio,-81.3656,40.8139,1,local,1
 18151.0,Steuben,Indiana,-85.0008,41.6439,3,imported,0

@@ -233,6 +233,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 48305.0,Lynn,Texas,-101.8161,33.1768,2,local,2
 26099.0,Macomb,Michigan,-82.9323,42.6957,2,imported,1
 26099.0,Macomb,Michigan,-82.9323,42.6957,2,local,1
+16065.0,Madison,Idaho,-111.6592,43.7841,1,imported,0
+16065.0,Madison,Idaho,-111.6592,43.7841,1,local,1
 26103.0,Marquette,Michigan,-87.6416,46.4313,2,imported,0
 26103.0,Marquette,Michigan,-87.6416,46.4313,2,local,2
 48317.0,Martin,Texas,-101.9513,32.306,3,imported,0
@@ -409,8 +411,6 @@ fips,county,state,longitude,latitude,cases_total,type,count
 27.0,Twin Cities Metro Area,Minnesota,-93.2903,44.9708,10,local,0
 6.0,Unknown County,California,-119.571346,37.162664,3,imported,0
 6.0,Unknown County,California,-119.571346,37.162664,3,local,3
-16.0,Unknown County,Idaho,-114.597875,44.352007,2,imported,0
-16.0,Unknown County,Idaho,-114.597875,44.352007,2,local,2
 17.0,Unknown County,Illinois,-89.152611,40.102875,2,imported,0
 17.0,Unknown County,Illinois,-89.152611,40.102875,2,local,2
 20.0,Unknown County,Kansas,-98.383430,38.498546,20,imported,0
