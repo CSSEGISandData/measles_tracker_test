@@ -1,8 +1,8 @@
 fips,county,state,longitude,latitude,cases_total,type,count
 18001.0,Adams,Indiana,-84.9367,40.7457,38,imported,0
 18001.0,Adams,Indiana,-84.9367,40.7457,38,local,38
-18003.0,Allen,Indiana,-85.0665,41.0909,31,imported,0
-18003.0,Allen,Indiana,-85.0665,41.0909,31,local,31
+18003.0,Allen,Indiana,-85.0665,41.0909,42,imported,0
+18003.0,Allen,Indiana,-85.0665,41.0909,42,local,42
 39005.0,Ashland,Ohio,-82.2707,40.846,5,imported,0
 39005.0,Ashland,Ohio,-82.2707,40.846,5,local,5
 21011.0,Bath,Kentucky,-83.7427,38.145,8,imported,0
