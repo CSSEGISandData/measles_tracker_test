@@ -1,4 +1,5 @@
 fips,county,state,longitude,latitude,deaths_total,type,count
+36099.0,Seneca,New York,-76.8238,42.7811,1,death,1
 36.0,Unknown County,New York,-75.596272,42.913397,1,death,1
 42027.0,Centre,Pennsylvania,-77.8199,40.9189,1,death,1
 42035.0,Clinton,Pennsylvania,-77.6385,41.234,1,death,1
