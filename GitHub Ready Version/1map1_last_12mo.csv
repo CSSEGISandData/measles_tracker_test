@@ -3,18 +3,18 @@ fips,county,state,longitude,latitude,cases_total,type,count
 29001.0,Adair,Missouri,-92.6007,40.1906,2,local,2
 8001.0,Adams,Colorado,-104.3379,39.8736,9,imported,1
 8001.0,Adams,Colorado,-104.3379,39.8736,9,local,8
-18001.0,Adams,Indiana,-84.9367,40.7457,68,imported,0
-18001.0,Adams,Indiana,-84.9367,40.7457,68,local,68
-42001.0,Adams,Pennsylvania,-77.2178,39.8715,1,imported,0
-42001.0,Adams,Pennsylvania,-77.2178,39.8715,1,local,1
+18001.0,Adams,Indiana,-84.9367,40.7457,78,imported,0
+18001.0,Adams,Indiana,-84.9367,40.7457,78,local,78
+42001.0,Adams,Pennsylvania,-77.2178,39.8715,2,imported,0
+42001.0,Adams,Pennsylvania,-77.2178,39.8715,2,local,2
 12001.0,Alachua,Florida,-82.3577,29.6747,2,imported,1
 12001.0,Alachua,Florida,-82.3577,29.6747,2,local,1
-36003.0,Allegany,New York,-78.0276,42.2574,6,imported,0
-36003.0,Allegany,New York,-78.0276,42.2574,6,local,6
+36003.0,Allegany,New York,-78.0276,42.2574,7,imported,0
+36003.0,Allegany,New York,-78.0276,42.2574,7,local,7
 42003.0,Allegheny,Pennsylvania,-79.9813,40.4688,2,imported,0
 42003.0,Allegheny,Pennsylvania,-79.9813,40.4688,2,local,2
-18003.0,Allen,Indiana,-85.0665,41.0909,75,imported,0
-18003.0,Allen,Indiana,-85.0665,41.0909,75,local,75
+18003.0,Allen,Indiana,-85.0665,41.0909,82,imported,0
+18003.0,Allen,Indiana,-85.0665,41.0909,82,local,82
 21003.0,Allen,Kentucky,-86.1904,36.7513,2,imported,0
 21003.0,Allen,Kentucky,-86.1904,36.7513,2,local,2
 39003.0,Allen,Ohio,-84.1058,40.7715,2,imported,1
@@ -39,8 +39,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 48019.0,Bandera,Texas,-99.2463,29.7472,5,local,0
 54001.0,Barbour,West Virginia,-80.003,39.133,1,imported,0
 54001.0,Barbour,West Virginia,-80.003,39.133,1,local,1
-21009.0,Barren,Kentucky,-85.9337,36.9656,5,imported,0
-21009.0,Barren,Kentucky,-85.9337,36.9656,5,local,5
+21009.0,Barren,Kentucky,-85.9337,36.9656,6,imported,0
+21009.0,Barren,Kentucky,-85.9337,36.9656,6,local,6
 55005.0,Barron,Wisconsin,-91.8483,45.4237,22,imported,0
 55005.0,Barron,Wisconsin,-91.8483,45.4237,22,local,22
 21011.0,Bath,Kentucky,-83.7427,38.145,41,imported,0
@@ -49,8 +49,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 0.0,Bear River,Utah,-112.1381,41.661,14,local,14
 45013.0,Beaufort,South Carolina,-80.7306,32.3857,1,imported,0
 45013.0,Beaufort,South Carolina,-80.7306,32.3857,1,local,1
-42009.0,Bedford,Pennsylvania,-78.4903,40.0065,2,imported,0
-42009.0,Bedford,Pennsylvania,-78.4903,40.0065,2,local,2
+42009.0,Bedford,Pennsylvania,-78.4903,40.0065,3,imported,0
+42009.0,Bedford,Pennsylvania,-78.4903,40.0065,3,local,3
 29015.0,Benton,Missouri,-93.2879,38.2949,7,imported,0
 29015.0,Benton,Missouri,-93.2879,38.2949,7,local,7
 42011.0,Berks,Pennsylvania,-75.926,40.4163,11,imported,0
@@ -111,14 +111,12 @@ fips,county,state,longitude,latitude,cases_total,type,count
 36011.0,Cayuga,New York,-76.5545,42.9175,7,local,7
 24015.0,Cecil,Maryland,-75.9407,39.5712,13,imported,0
 24015.0,Cecil,Maryland,-75.9407,39.5712,13,local,13
-19.0,Central,Iowa,-93.40754375,41.84471875,2,imported,1
-19.0,Central,Iowa,-93.40754375,41.84471875,2,local,1
 0.0,Central,Utah,-111.948021,40.385835,121,imported,0
 0.0,Central,Utah,-111.948021,40.385835,121,local,121
-0.0,Central Region,Virginia,-78.21679447,37.4025616,213,imported,0
-0.0,Central Region,Virginia,-78.21679447,37.4025616,213,local,213
-42027.0,Centre,Pennsylvania,-77.8199,40.9189,61,imported,0
-42027.0,Centre,Pennsylvania,-77.8199,40.9189,61,local,61
+0.0,Central Region,Virginia,-78.21679447,37.4025616,215,imported,0
+0.0,Central Region,Virginia,-78.21679447,37.4025616,215,local,215
+42027.0,Centre,Pennsylvania,-77.8199,40.9189,69,imported,0
+42027.0,Centre,Pennsylvania,-77.8199,40.9189,69,local,69
 24017.0,Charles,Maryland,-76.9922,38.5073,6,imported,0
 24017.0,Charles,Maryland,-76.9922,38.5073,6,local,6
 36013.0,Chautauqua,New York,-79.3663,42.2281,12,imported,0
@@ -129,8 +127,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 36017.0,Chenango,New York,-75.6116,42.4935,3,local,3
 45021.0,Cherokee,South Carolina,-81.6206,35.0481,36,imported,0
 45021.0,Cherokee,South Carolina,-81.6206,35.0481,36,local,36
-42029.0,Chester,Pennsylvania,-75.7484,39.9731,115,imported,1
-42029.0,Chester,Pennsylvania,-75.7484,39.9731,115,local,114
+42029.0,Chester,Pennsylvania,-75.7484,39.9731,127,imported,1
+42029.0,Chester,Pennsylvania,-75.7484,39.9731,127,local,126
 55017.0,Chippewa,Wisconsin,-91.2799,45.0694,57,imported,0
 55017.0,Chippewa,Wisconsin,-91.2799,45.0694,57,local,57
 21047.0,Christian,Kentucky,-87.4904,36.8941,81,imported,0
@@ -145,14 +143,14 @@ fips,county,state,longitude,latitude,cases_total,type,count
 18019.0,Clark,Indiana,-85.7073,38.4772,3,local,3
 53011.0,Clark,Washington,-122.4825,45.7792,21,imported,1
 53011.0,Clark,Washington,-122.4825,45.7792,21,local,20
-55019.0,Clark,Wisconsin,-90.6121,44.7347,62,imported,0
-55019.0,Clark,Wisconsin,-90.6121,44.7347,62,local,62
+55019.0,Clark,Wisconsin,-90.6121,44.7347,64,imported,0
+55019.0,Clark,Wisconsin,-90.6121,44.7347,64,local,64
 42033.0,Clearfield,Pennsylvania,-78.4742,41.0,51,imported,0
 42033.0,Clearfield,Pennsylvania,-78.4742,41.0,51,local,51
 27029.0,Clearwater,Minnesota,-95.379,47.5777,1,imported,0
 27029.0,Clearwater,Minnesota,-95.379,47.5777,1,local,1
-42035.0,Clinton,Pennsylvania,-77.6385,41.234,73,imported,0
-42035.0,Clinton,Pennsylvania,-77.6385,41.234,73,local,73
+42035.0,Clinton,Pennsylvania,-77.6385,41.234,76,imported,0
+42035.0,Clinton,Pennsylvania,-77.6385,41.234,76,local,76
 13.0,Coastal Health District,Georgia,-81.37,31.81,1,imported,1
 13.0,Coastal Health District,Georgia,-81.37,31.81,1,local,0
 4005.0,Coconino,Arizona,-111.7705,35.8387,5,imported,0
@@ -163,8 +161,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 12021.0,Collier,Florida,-81.3474,26.1108,99,local,96
 42037.0,Columbia,Pennsylvania,-76.4052,41.0486,5,imported,0
 42037.0,Columbia,Pennsylvania,-76.4052,41.0486,5,local,5
-55021.0,Columbia,Wisconsin,-89.3337,43.4666,135,imported,0
-55021.0,Columbia,Wisconsin,-89.3337,43.4666,135,local,135
+55021.0,Columbia,Wisconsin,-89.3337,43.4666,137,imported,0
+55021.0,Columbia,Wisconsin,-89.3337,43.4666,137,local,137
 6013.0,Contra Costa,California,-121.9275,37.9192,1,imported,0
 6013.0,Contra Costa,California,-121.9275,37.9192,1,local,1
 17031.0,Cook,Illinois,-87.8168,41.8401,9,imported,2
@@ -179,6 +177,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 55023.0,Crawford,Wisconsin,-90.931,43.2395,21,local,21
 27035.0,Crow Wing,Minnesota,-94.0709,46.4824,7,imported,0
 27035.0,Crow Wing,Minnesota,-94.0709,46.4824,7,local,7
+21057.0,Cumberland,Kentucky,-85.3885,36.7866,3,imported,0
+21057.0,Cumberland,Kentucky,-85.3885,36.7866,3,local,3
 42041.0,Cumberland,Pennsylvania,-77.2655,40.1636,5,imported,0
 42041.0,Cumberland,Pennsylvania,-77.2655,40.1636,5,local,5
 39035.0,Cuyahoga,Ohio,-81.6586,41.4243,5,imported,2
@@ -197,8 +197,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 49011.0,Davis,Utah,-112.1115,40.99,15,local,15
 17037.0,DeKalb,Illinois,-88.7703,41.8935,1,imported,0
 17037.0,DeKalb,Illinois,-88.7703,41.8935,1,local,1
-18033.0,DeKalb,Indiana,-84.9991,41.3976,11,imported,0
-18033.0,DeKalb,Indiana,-84.9991,41.3976,11,local,11
+18033.0,DeKalb,Indiana,-84.9991,41.3976,12,imported,0
+18033.0,DeKalb,Indiana,-84.9991,41.3976,12,local,12
 39039.0,Defiance,Ohio,-84.4905,41.3239,3,imported,1
 39039.0,Defiance,Ohio,-84.4905,41.3239,3,local,2
 8029.0,Delta,Colorado,-107.8629,38.8614,1,imported,0
@@ -221,10 +221,10 @@ fips,county,state,longitude,latitude,cases_total,type,count
 12031.0,Duval,Florida,-81.6715,30.3313,8,local,8
 0.0,East Tennessee Region,Tennessee,-84.0054,35.8587,7,imported,0
 0.0,East Tennessee Region,Tennessee,-84.0054,35.8587,7,local,7
-0.0,Eastern Region,Virginia,-76.44495462,36.95649803,2,imported,0
-0.0,Eastern Region,Virginia,-76.44495462,36.95649803,2,local,2
-55035.0,Eau Claire,Wisconsin,-91.286,44.7268,19,imported,0
-55035.0,Eau Claire,Wisconsin,-91.286,44.7268,19,local,19
+0.0,Eastern Region,Virginia,-76.44495462,36.95649803,3,imported,0
+0.0,Eastern Region,Virginia,-76.44495462,36.95649803,3,local,3
+55035.0,Eau Claire,Wisconsin,-91.286,44.7268,24,imported,0
+55035.0,Eau Claire,Wisconsin,-91.286,44.7268,24,local,24
 35015.0,Eddy,New Mexico,-104.3044,32.4714,4,imported,0
 35015.0,Eddy,New Mexico,-104.3044,32.4714,4,local,4
 46045.0,Edmunds,South Dakota,-99.2153,45.4188,1,imported,0
@@ -233,10 +233,10 @@ fips,county,state,longitude,latitude,cases_total,type,count
 48141.0,El Paso,Texas,-106.2348,31.7686,85,local,85
 42047.0,Elk,Pennsylvania,-78.6491,41.4251,10,imported,0
 42047.0,Elk,Pennsylvania,-78.6491,41.4251,10,local,10
-18039.0,Elkhart,Indiana,-85.8587,41.5974,11,imported,0
-18039.0,Elkhart,Indiana,-85.8587,41.5974,11,local,11
-36029.0,Erie,New York,-78.7323,42.7639,2,imported,1
-36029.0,Erie,New York,-78.7323,42.7639,2,local,1
+18039.0,Elkhart,Indiana,-85.8587,41.5974,14,imported,0
+18039.0,Elkhart,Indiana,-85.8587,41.5974,14,local,14
+36029.0,Erie,New York,-78.7323,42.7639,4,imported,1
+36029.0,Erie,New York,-78.7323,42.7639,4,local,3
 12033.0,Escambia,Florida,-87.363,30.669,5,imported,1
 12033.0,Escambia,Florida,-87.363,30.669,5,local,4
 36031.0,Essex,New York,-73.7726,44.1172,1,imported,0
@@ -267,8 +267,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 39053.0,Gallia,Ohio,-82.3169,38.8247,38,local,38
 39055.0,Geauga,Ohio,-81.1786,41.4996,77,imported,0
 39055.0,Geauga,Ohio,-81.1786,41.4996,77,local,77
-30037.0,Golden Valley,Montana,-109.1752,46.3812,3,imported,0
-30037.0,Golden Valley,Montana,-109.1752,46.3812,3,local,3
+30037.0,Golden Valley,Montana,-109.1752,46.3812,4,imported,0
+30037.0,Golden Valley,Montana,-109.1752,46.3812,4,local,4
 38035.0,Grand Forks,North Dakota,-97.4569,47.9219,14,imported,2
 38035.0,Grand Forks,North Dakota,-97.4569,47.9219,14,local,12
 46051.0,Grant,South Dakota,-96.7677,45.1719,6,imported,5
@@ -279,8 +279,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 55043.0,Grant,Wisconsin,-90.7062,42.8675,503,local,503
 25025.0,Greater Boston,Massachusetts,-71.0735,42.3329,1,imported,1
 25025.0,Greater Boston,Massachusetts,-71.0735,42.3329,1,local,0
-55047.0,Green Lake,Wisconsin,-89.0449,43.8004,82,imported,0
-55047.0,Green Lake,Wisconsin,-89.0449,43.8004,82,local,82
+55047.0,Green Lake,Wisconsin,-89.0449,43.8004,94,imported,0
+55047.0,Green Lake,Wisconsin,-89.0449,43.8004,94,local,94
 29077.0,Greene,Missouri,-93.342,37.2581,3,imported,0
 29077.0,Greene,Missouri,-93.342,37.2581,3,local,3
 45045.0,Greenville,South Carolina,-82.3706,34.8941,9,imported,0
@@ -333,24 +333,24 @@ fips,county,state,longitude,latitude,cases_total,type,count
 48229.0,Hudspeth,Texas,-105.3865,31.4562,136,local,136
 42061.0,Huntingdon,Pennsylvania,-77.9812,40.4169,9,imported,0
 42061.0,Huntingdon,Pennsylvania,-77.9812,40.4169,9,local,9
-42063.0,Indiana,Pennsylvania,-79.0876,40.652,77,imported,0
-42063.0,Indiana,Pennsylvania,-79.0876,40.652,77,local,77
+42063.0,Indiana,Pennsylvania,-79.0876,40.652,80,imported,0
+42063.0,Indiana,Pennsylvania,-79.0876,40.652,80,local,80
 55049.0,Iowa,Wisconsin,-90.1354,43.0005,100,imported,0
 55049.0,Iowa,Wisconsin,-90.1354,43.0005,100,local,100
 29095.0,Jackson,Missouri,-94.3461,39.0085,1,imported,0
 29095.0,Jackson,Missouri,-94.3461,39.0085,1,local,1
 39079.0,Jackson,Ohio,-82.6184,39.0196,2,imported,0
 39079.0,Jackson,Ohio,-82.6184,39.0196,2,local,2
-55053.0,Jackson,Wisconsin,-90.8052,44.3192,198,imported,0
-55053.0,Jackson,Wisconsin,-90.8052,44.3192,198,local,198
+55053.0,Jackson,Wisconsin,-90.8052,44.3192,209,imported,0
+55053.0,Jackson,Wisconsin,-90.8052,44.3192,209,local,209
 13159.0,Jasper,Georgia,-83.688,33.3165,5,imported,1
 13159.0,Jasper,Georgia,-83.688,33.3165,5,local,4
-18075.0,Jay,Indiana,-85.0056,40.4379,9,imported,0
-18075.0,Jay,Indiana,-85.0056,40.4379,9,local,9
+18075.0,Jay,Indiana,-85.0056,40.4379,12,imported,0
+18075.0,Jay,Indiana,-85.0056,40.4379,12,local,12
 8059.0,Jefferson,Colorado,-105.2505,39.5864,1,imported,0
 8059.0,Jefferson,Colorado,-105.2505,39.5864,1,local,1
-18077.0,Jefferson,Indiana,-85.4386,38.7858,3,imported,0
-18077.0,Jefferson,Indiana,-85.4386,38.7858,3,local,3
+18077.0,Jefferson,Indiana,-85.4386,38.7858,4,imported,0
+18077.0,Jefferson,Indiana,-85.4386,38.7858,4,local,4
 36045.0,Jefferson,New York,-75.9203,44.0496,2,imported,0
 36045.0,Jefferson,New York,-75.9203,44.0496,2,local,2
 42065.0,Jefferson,Pennsylvania,-78.9994,41.1282,123,imported,0
@@ -363,8 +363,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 21113.0,Jessamine,Kentucky,-84.5809,37.872,4,local,4
 37101.0,Johnston,North Carolina,-78.3657,35.5178,1,imported,0
 37101.0,Johnston,North Carolina,-78.3657,35.5178,1,local,1
-42067.0,Juniata,Pennsylvania,-77.4022,40.5311,37,imported,0
-42067.0,Juniata,Pennsylvania,-77.4022,40.5311,37,local,37
+42067.0,Juniata,Pennsylvania,-77.4022,40.5311,41,imported,0
+42067.0,Juniata,Pennsylvania,-77.4022,40.5311,41,local,41
 27065.0,Kanabec,Minnesota,-93.2934,45.9452,2,imported,0
 27065.0,Kanabec,Minnesota,-93.2934,45.9452,2,local,2
 17089.0,Kane,Illinois,-88.4286,41.9388,2,imported,0
@@ -389,16 +389,16 @@ fips,county,state,longitude,latitude,cases_total,type,count
 16055.0,Kootenai,Idaho,-116.7018,47.6744,2,local,2
 18085.0,Kosciusko,Indiana,-85.8607,41.2441,5,imported,0
 18085.0,Kosciusko,Indiana,-85.8607,41.2441,5,local,5
-18087.0,LaGrange,Indiana,-85.4265,41.6426,86,imported,0
-18087.0,LaGrange,Indiana,-85.4265,41.6426,86,local,86
+18087.0,LaGrange,Indiana,-85.4265,41.6426,89,imported,0
+18087.0,LaGrange,Indiana,-85.4265,41.6426,89,local,89
 55065.0,Lafayette,Wisconsin,-90.1317,42.6605,457,imported,0
 55065.0,Lafayette,Wisconsin,-90.1317,42.6605,457,local,457
 8065.0,Lake,Colorado,-106.3448,39.2025,6,imported,0
 8065.0,Lake,Colorado,-106.3448,39.2025,6,local,6
 31109.0,Lancaster,Nebraska,-96.6878,40.7842,1,imported,0
 31109.0,Lancaster,Nebraska,-96.6878,40.7842,1,local,1
-42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,667,imported,0
-42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,667,local,667
+42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,692,imported,0
+42071.0,Lancaster,Pennsylvania,-76.2477,40.0424,692,local,692
 55067.0,Langlade,Wisconsin,-89.0719,45.2623,11,imported,0
 55067.0,Langlade,Wisconsin,-89.0719,45.2623,11,local,11
 8069.0,Larimer,Colorado,-105.4611,40.6664,1,imported,0
@@ -431,8 +431,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 48303.0,Lubbock,Texas,-101.8205,33.6102,53,local,52
 35029.0,Luna,New Mexico,-107.7499,32.1823,26,imported,0
 35029.0,Luna,New Mexico,-107.7499,32.1823,26,local,26
-42081.0,Lycoming,Pennsylvania,-77.0645,41.3434,17,imported,0
-42081.0,Lycoming,Pennsylvania,-77.0645,41.3434,17,local,17
+42081.0,Lycoming,Pennsylvania,-77.0645,41.3434,19,imported,0
+42081.0,Lycoming,Pennsylvania,-77.0645,41.3434,19,local,19
 26099.0,Macomb,Michigan,-82.9323,42.6957,4,imported,1
 26099.0,Macomb,Michigan,-82.9323,42.6957,4,local,3
 13193.0,Macon,Georgia,-84.0425,32.3584,7,imported,0
@@ -451,12 +451,12 @@ fips,county,state,longitude,latitude,cases_total,type,count
 39099.0,Mahoning,Ohio,-80.7763,41.0146,2,local,2
 12081.0,Manatee,Florida,-82.3153,27.4719,3,imported,1
 12081.0,Manatee,Florida,-82.3153,27.4719,3,local,2
-55073.0,Marathon,Wisconsin,-89.7591,44.8983,13,imported,0
-55073.0,Marathon,Wisconsin,-89.7591,44.8983,13,local,13
+55073.0,Marathon,Wisconsin,-89.7591,44.8983,16,imported,0
+55073.0,Marathon,Wisconsin,-89.7591,44.8983,16,local,16
 4013.0,Maricopa,Arizona,-112.4915,33.349,28,imported,0
 4013.0,Maricopa,Arizona,-112.4915,33.349,28,local,28
-55077.0,Marquette,Wisconsin,-89.3987,43.8196,103,imported,0
-55077.0,Marquette,Wisconsin,-89.3987,43.8196,103,local,103
+55077.0,Marquette,Wisconsin,-89.3987,43.8196,113,imported,0
+55077.0,Marquette,Wisconsin,-89.3987,43.8196,113,local,113
 42083.0,McKean,Pennsylvania,-78.569,41.8076,19,imported,0
 42083.0,McKean,Pennsylvania,-78.569,41.8076,19,local,19
 37119.0,Mecklenburg,North Carolina,-80.8328,35.2467,3,imported,0
@@ -479,8 +479,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 12086.0,Miami-Dade,Florida,-80.5624,25.615,2,local,2
 0.0,Mid-Cumberland Region,Tennessee,-87.0033,36.2448,4,imported,0
 0.0,Mid-Cumberland Region,Tennessee,-87.0033,36.2448,4,local,4
-42087.0,Mifflin,Pennsylvania,-77.617,40.6104,216,imported,0
-42087.0,Mifflin,Pennsylvania,-77.617,40.6104,216,local,216
+42087.0,Mifflin,Pennsylvania,-77.617,40.6104,217,imported,0
+42087.0,Mifflin,Pennsylvania,-77.617,40.6104,217,local,217
 27095.0,Mille Lacs,Minnesota,-93.6301,45.938,2,imported,0
 27095.0,Mille Lacs,Minnesota,-93.6301,45.938,2,local,2
 26113.0,Missaukee,Michigan,-85.0947,44.3374,1,imported,0
@@ -491,14 +491,12 @@ fips,county,state,longitude,latitude,cases_total,type,count
 26115.0,Monroe,Michigan,-83.5394,41.9291,1,local,1
 39111.0,Monroe,Ohio,-81.0829,39.7274,1,imported,0
 39111.0,Monroe,Ohio,-81.0829,39.7274,1,local,1
-55081.0,Monroe,Wisconsin,-90.6178,43.9457,261,imported,0
-55081.0,Monroe,Wisconsin,-90.6178,43.9457,261,local,261
-8083.0,Montezuma,Colorado,-108.5966,37.3386,4,imported,0
-8083.0,Montezuma,Colorado,-108.5966,37.3386,4,local,4
+55081.0,Monroe,Wisconsin,-90.6178,43.9457,440,imported,0
+55081.0,Monroe,Wisconsin,-90.6178,43.9457,440,local,440
 18107.0,Montgomery,Indiana,-86.8933,40.0404,1,imported,0
 18107.0,Montgomery,Indiana,-86.8933,40.0404,1,local,1
-36057.0,Montgomery,New York,-74.4397,42.9023,11,imported,0
-36057.0,Montgomery,New York,-74.4397,42.9023,11,local,11
+36057.0,Montgomery,New York,-74.4397,42.9023,12,imported,0
+36057.0,Montgomery,New York,-74.4397,42.9023,12,local,12
 42091.0,Montgomery,Pennsylvania,-75.3673,40.2108,4,imported,1
 42091.0,Montgomery,Pennsylvania,-75.3673,40.2108,4,local,3
 48339.0,Montgomery,Texas,-95.503,30.3002,4,imported,0
@@ -533,16 +531,14 @@ fips,county,state,longitude,latitude,cases_total,type,count
 0.0,Northern Region,Virginia,-77.35213021,38.85513733,9,local,9
 42097.0,Northumberland,Pennsylvania,-76.7095,40.852,16,imported,0
 42097.0,Northumberland,Pennsylvania,-76.7095,40.852,16,local,16
-0.0,Northwest Region,Virginia,-78.1659225,38.47988218,10,imported,2
-0.0,Northwest Region,Virginia,-78.1659225,38.47988218,10,local,8
-26125.0,Oakland,Michigan,-83.3858,42.6604,2,imported,1
-26125.0,Oakland,Michigan,-83.3858,42.6604,2,local,1
-18115.0,Ohio,Indiana,-84.9651,38.9501,2,imported,0
-18115.0,Ohio,Indiana,-84.9651,38.9501,2,local,2
+0.0,Northwest Region,Virginia,-78.1659225,38.47988218,13,imported,2
+0.0,Northwest Region,Virginia,-78.1659225,38.47988218,13,local,11
+18115.0,Ohio,Indiana,-84.9651,38.9501,3,imported,0
+18115.0,Ohio,Indiana,-84.9651,38.9501,3,local,3
 36065.0,Oneida,New York,-75.4358,43.2418,2,imported,0
 36065.0,Oneida,New York,-75.4358,43.2418,2,local,2
-36069.0,Ontario,New York,-77.2998,42.8528,8,imported,0
-36069.0,Ontario,New York,-77.2998,42.8528,8,local,8
+36069.0,Ontario,New York,-77.2998,42.8528,26,imported,0
+36069.0,Ontario,New York,-77.2998,42.8528,26,local,26
 6059.0,Orange,California,-117.7609,33.7031,8,imported,6
 6059.0,Orange,California,-117.7609,33.7031,8,local,2
 12095.0,Orange,Florida,-81.3235,28.5144,3,imported,0
@@ -569,8 +565,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 12099.0,Palm Beach,Florida,-80.4655,26.6476,4,local,4
 56029.0,Park,Wyoming,-109.5879,44.5205,1,imported,1
 56029.0,Park,Wyoming,-109.5879,44.5205,1,local,0
-18121.0,Parke,Indiana,-87.2064,39.7736,39,imported,0
-18121.0,Parke,Indiana,-87.2064,39.7736,39,local,39
+18121.0,Parke,Indiana,-87.2064,39.7736,48,imported,0
+18121.0,Parke,Indiana,-87.2064,39.7736,48,local,48
 12101.0,Pasco,Florida,-82.392,28.3092,3,imported,0
 12101.0,Pasco,Florida,-82.392,28.3092,3,local,3
 39125.0,Paulding,Ohio,-84.5802,41.1166,1,imported,0
@@ -637,8 +633,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 22071.0,Region 1,Louisiana,-89.999761,29.903565,3,local,1
 55103.0,Richland,Wisconsin,-90.4295,43.3756,1,imported,0
 55103.0,Richland,Wisconsin,-90.4295,43.3756,1,local,1
-18137.0,Ripley,Indiana,-85.2624,39.1035,3,imported,0
-18137.0,Ripley,Indiana,-85.2624,39.1035,3,local,3
+18137.0,Ripley,Indiana,-85.2624,39.1035,2,imported,0
+18137.0,Ripley,Indiana,-85.2624,39.1035,2,local,2
 6065.0,Riverside,California,-115.9938,33.7436,6,imported,1
 6065.0,Riverside,California,-115.9938,33.7436,6,local,5
 55105.0,Rock,Wisconsin,-89.0716,42.6712,5,imported,0
@@ -683,8 +679,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 18143.0,Scott,Indiana,-85.7475,38.6851,1,local,1
 27139.0,Scott,Minnesota,-93.5359,44.6485,2,imported,0
 27139.0,Scott,Minnesota,-93.5359,44.6485,2,local,2
-36099.0,Seneca,New York,-76.8238,42.7811,160,imported,0
-36099.0,Seneca,New York,-76.8238,42.7811,160,local,160
+36099.0,Seneca,New York,-76.8238,42.7811,195,imported,0
+36099.0,Seneca,New York,-76.8238,42.7811,195,local,195
 6089.0,Shasta,California,-122.0405,40.7637,10,imported,0
 6089.0,Shasta,California,-122.0405,40.7637,10,local,10
 55115.0,Shawano,Wisconsin,-88.7654,44.7892,26,imported,0
@@ -707,8 +703,8 @@ fips,county,state,longitude,latitude,cases_total,type,count
 45083.0,Spartanburg,South Carolina,-81.9908,34.9309,940,local,935
 53063.0,Spokane,Washington,-117.404,47.6207,2,imported,1
 53063.0,Spokane,Washington,-117.404,47.6207,2,local,1
-55109.0,St. Croix,Wisconsin,-92.4526,45.034,45,imported,0
-55109.0,St. Croix,Wisconsin,-92.4526,45.034,45,local,45
+55109.0,St. Croix,Wisconsin,-92.4526,45.034,54,imported,0
+55109.0,St. Croix,Wisconsin,-92.4526,45.034,54,local,54
 12109.0,St. Johns,Florida,-81.4407,29.9016,3,imported,0
 12109.0,St. Johns,Florida,-81.4407,29.9016,3,local,3
 26149.0,St. Joseph,Michigan,-85.5278,41.9144,13,imported,0
@@ -725,20 +721,20 @@ fips,county,state,longitude,latitude,cases_total,type,count
 18149.0,Starke,Indiana,-86.6476,41.2809,1,local,1
 18151.0,Steuben,Indiana,-85.0008,41.6439,5,imported,0
 18151.0,Steuben,Indiana,-85.0008,41.6439,5,local,5
-36101.0,Steuben,New York,-77.3838,42.2678,23,imported,0
-36101.0,Steuben,New York,-77.3838,42.2678,23,local,23
+36101.0,Steuben,New York,-77.3838,42.2678,37,imported,0
+36101.0,Steuben,New York,-77.3838,42.2678,37,local,37
 53065.0,Stevens,Washington,-117.8552,48.3991,3,imported,0
 53065.0,Stevens,Washington,-117.8552,48.3991,3,local,3
 49043.0,Summit,Utah,-110.9557,40.8683,5,imported,0
 49043.0,Summit,Utah,-110.9557,40.8683,5,local,5
-18155.0,Switzerland,Indiana,-85.037,38.8262,10,imported,0
-18155.0,Switzerland,Indiana,-85.037,38.8262,10,local,10
-55119.0,Taylor,Wisconsin,-90.5012,45.2116,24,imported,0
-55119.0,Taylor,Wisconsin,-90.5012,45.2116,24,local,24
+18155.0,Switzerland,Indiana,-85.037,38.8262,11,imported,0
+18155.0,Switzerland,Indiana,-85.037,38.8262,11,local,11
+55119.0,Taylor,Wisconsin,-90.5012,45.2116,25,imported,0
+55119.0,Taylor,Wisconsin,-90.5012,45.2116,25,local,25
 16081.0,Teton,Idaho,-111.2076,43.7594,1,imported,0
 16081.0,Teton,Idaho,-111.2076,43.7594,1,local,1
-56039.0,Teton,Wyoming,-110.5898,43.9346,5,imported,0
-56039.0,Teton,Wyoming,-110.5898,43.9346,5,local,5
+56039.0,Teton,Wyoming,-110.5898,43.9346,1,imported,0
+56039.0,Teton,Wyoming,-110.5898,43.9346,1,local,1
 29215.0,Texas,Missouri,-91.9651,37.3173,2,imported,0
 29215.0,Texas,Missouri,-91.9651,37.3173,2,local,2
 36107.0,Tioga,New York,-76.3063,42.1703,1,imported,0
@@ -819,12 +815,12 @@ fips,county,state,longitude,latitude,cases_total,type,count
 42123.0,Warren,Pennsylvania,-79.2741,41.8145,23,local,23
 49051.0,Wasatch,Utah,-111.1682,40.3308,12,imported,0
 49051.0,Wasatch,Utah,-111.1682,40.3308,12,local,12
-55129.0,Washburn,Wisconsin,-91.7912,45.8992,1,imported,0
-55129.0,Washburn,Wisconsin,-91.7912,45.8992,1,local,1
+55129.0,Washburn,Wisconsin,-91.7912,45.8992,2,imported,0
+55129.0,Washburn,Wisconsin,-91.7912,45.8992,2,local,2
 11001.0,Washington,District of Columbia,-77.0163,38.9047,2,imported,1
 11001.0,Washington,District of Columbia,-77.0163,38.9047,2,local,1
-18175.0,Washington,Indiana,-86.1053,38.6,3,imported,0
-18175.0,Washington,Indiana,-86.1053,38.6,3,local,3
+18175.0,Washington,Indiana,-86.1053,38.6,9,imported,0
+18175.0,Washington,Indiana,-86.1053,38.6,9,local,9
 21229.0,Washington,Kentucky,-85.1748,37.7534,5,imported,0
 21229.0,Washington,Kentucky,-85.1748,37.7534,5,local,5
 42125.0,Washington,Pennsylvania,-80.2483,40.1894,1,imported,0
@@ -837,12 +833,12 @@ fips,county,state,longitude,latitude,cases_total,type,count
 26161.0,Washtenaw,Michigan,-83.8388,42.2532,7,local,6
 55133.0,Waukesha,Wisconsin,-88.3045,43.0182,1,imported,1
 55133.0,Waukesha,Wisconsin,-88.3045,43.0182,1,local,0
-55135.0,Waupaca,Wisconsin,-88.9648,44.4705,89,imported,0
-55135.0,Waupaca,Wisconsin,-88.9648,44.4705,89,local,89
+55135.0,Waupaca,Wisconsin,-88.9648,44.4705,91,imported,0
+55135.0,Waupaca,Wisconsin,-88.9648,44.4705,91,local,91
 55137.0,Waushara,Wisconsin,-89.2429,44.1131,1,imported,0
 55137.0,Waushara,Wisconsin,-89.2429,44.1131,1,local,1
-18177.0,Wayne,Indiana,-85.0099,39.8644,32,imported,0
-18177.0,Wayne,Indiana,-85.0099,39.8644,32,local,32
+18177.0,Wayne,Indiana,-85.0099,39.8644,39,imported,0
+18177.0,Wayne,Indiana,-85.0099,39.8644,39,local,39
 36117.0,Wayne,New York,-77.0294,43.1566,10,imported,0
 36117.0,Wayne,New York,-77.0294,43.1566,10,local,10
 39169.0,Wayne,Ohio,-81.888,40.8289,67,imported,0
@@ -855,8 +851,10 @@ fips,county,state,longitude,latitude,cases_total,type,count
 8123.0,Weld,Colorado,-104.3925,40.5548,7,local,7
 42129.0,Westmoreland,Pennsylvania,-79.4668,40.3109,2,imported,0
 42129.0,Westmoreland,Pennsylvania,-79.4668,40.3109,2,local,2
-18183.0,Whitley,Indiana,-85.5051,41.1394,1,imported,0
-18183.0,Whitley,Indiana,-85.5051,41.1394,1,local,1
+56045.0,Weston,Wyoming,-104.5677,43.8404,29,imported,0
+56045.0,Weston,Wyoming,-104.5677,43.8404,29,local,29
+18183.0,Whitley,Indiana,-85.5051,41.1394,2,imported,0
+18183.0,Whitley,Indiana,-85.5051,41.1394,2,local,2
 38105.0,Williams,North Dakota,-103.4802,48.3437,19,imported,1
 38105.0,Williams,North Dakota,-103.4802,48.3437,19,local,18
 39171.0,Williams,Ohio,-84.5881,41.5603,1,imported,0
@@ -871,9 +869,9 @@ fips,county,state,longitude,latitude,cases_total,type,count
 27171.0,Wright,Minnesota,-93.963,45.174,3,local,3
 29229.0,Wright,Missouri,-92.4687,37.2702,9,imported,0
 29229.0,Wright,Missouri,-92.4687,37.2702,9,local,9
-36123.0,Yates,New York,-77.1055,42.6335,5,imported,0
-36123.0,Yates,New York,-77.1055,42.6335,5,local,5
+36123.0,Yates,New York,-77.1055,42.6335,18,imported,0
+36123.0,Yates,New York,-77.1055,42.6335,18,local,18
 4025.0,Yavapai,Arizona,-112.5537,34.5998,1,imported,0
 4025.0,Yavapai,Arizona,-112.5537,34.5998,1,local,1
-42133.0,York,Pennsylvania,-76.7265,39.92,47,imported,0
-42133.0,York,Pennsylvania,-76.7265,39.92,47,local,47
+42133.0,York,Pennsylvania,-76.7265,39.92,49,imported,0
+42133.0,York,Pennsylvania,-76.7265,39.92,49,local,49
