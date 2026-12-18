@@ -1,5 +1,7 @@
 fips,county,state,longitude,latitude,deaths_total,type,count
 18033.0,DeKalb,Indiana,-84.9991,41.3976,1,death,1
+18103.0,Miami,Indiana,-86.045,40.7695,1,death,1
+18121.0,Parke,Indiana,-87.2064,39.7736,1,death,1
 36099.0,Seneca,New York,-76.8238,42.7811,1,death,1
 36.0,Unknown County,New York,-75.596272,42.913397,1,death,1
 39169.0,Wayne,Ohio,-81.888,40.8289,1,death,1
